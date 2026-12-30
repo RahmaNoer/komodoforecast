@@ -1,0 +1,62 @@
+{
+ "saved": "2026-11-17 17:56 UTC",
+ "n": 69,
+ "items": [
+  {
+   "i": 4,
+   "kind": "input",
+   "id": "wind_dir_deg_dd",
+   "label": "Arah Angin (derajat)",
+   "value": "190"
+  },
+  {
+   "i": 5,
+   "kind": "input",
+   "id": "wind_speed_ff",
+   "label": "Kecepatan Angin (knot)",
+   "value": "1"
+  },
+  {
+   "i": 13,
+   "kind": "input",
+   "id": "input_qff",
+   "label": "Tekanan QFF",
+   "value": "1010.4"
+  },
+  {
+   "i": 14,
+   "kind": "input",
+   "id": "input_qfe",
+   "label": "Tekanan QFE",
+   "value": "1002.8"
+  },
+  {
+   "i": 15,
+   "kind": "input",
+   "id": "temp_drybulb_c_tttttt",
+   "label": "Suhu Bola Kering (℃)",
+   "value": "26.7"
+  },
+  {
+   "i": 16,
+   "kind": "input",
+   "id": "temp_wetbulb_c",
+   "label": "Suhu Bola Basah (℃)",
+   "value": "24.7"
+  },
+  {
+   "i": 20,
+   "kind": "input",
+   "id": "rainfall_last_mm",
+   "label": "Hujan takaran terakhir (mm)",
+   "value": "0"
+  },
+  {
+   "i": 68,
+   "kind": "custom",
+   "id": "",
+   "label": "Router Transition",
+   "value": "Zoom Fade"
+  }
+ ]
+}
